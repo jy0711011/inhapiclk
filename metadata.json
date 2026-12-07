@@ -1,0 +1,8 @@
+{
+  "name": "인하픽 (InhaPick)",
+  "description": "인하공업전문대학 재학생을 위한 인하대 후문·동인천 로컬 감성 스팟 및 공강 코스 큐레이션 플랫폼",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
